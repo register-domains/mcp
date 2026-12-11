@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "domains.register/domain-search",
+  "title": "Register.Domains",
+  "description": "Domain availability, name ideas, USD prices and ccTLD rules (local presence, Trustee, documents).",
+  "version": "1.0.0",
+  "websiteUrl": "https://register.domains",
+  "icons": [
+    {"src": "https://public-mcp.register.domains/icon.png", "mimeType": "image/png", "sizes": ["180x180"]}
+  ],
+  "remotes": [
+    {"type": "streamable-http", "url": "https://public-mcp.register.domains/v1/mcp"}
+  ]
+}
