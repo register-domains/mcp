@@ -29,6 +29,12 @@ claude mcp add --transport http register-domains https://public-mcp.register.dom
 codex mcp add register-domains --url https://public-mcp.register.domains/v1/mcp
 ```
 
+**Grok Build CLI (formerly Cursor CLI)**
+
+```bash
+grok mcp add --transport http register-domains https://public-mcp.register.domains/v1/mcp
+```
+
 **Claude on the web and desktop:** add the [Register.Domains connector](https://claude.ai/directory/register-domains)
 from the Claude directory.
 
