@@ -35,6 +35,9 @@ codex mcp add register-domains --url https://public-mcp.register.domains/v1/mcp
 grok mcp add --transport http register-domains https://public-mcp.register.domains/v1/mcp
 ```
 
+**ChatGPT:** open the [Register.Domains plugin](https://chatgpt.com/plugins/plugin_asdk_app_6ae381726f848191a29546fa949932b5)
+and select Connect. It checks availability, suggests names and explains the requirements of each extension.
+
 **Claude on the web and desktop:** add the [Register.Domains connector](https://claude.ai/directory/register-domains)
 from the Claude directory.
 
